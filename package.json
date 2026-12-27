@@ -1,8 +1,0 @@
-{
-  "name": "vice-district",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "build": "node build.mjs"
-  }
-}
